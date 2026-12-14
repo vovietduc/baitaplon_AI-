@@ -1,0 +1,5 @@
+vehicle:
+  capacity_kwh: 40.0
+  initial_energy_kwh: 20.0
+  reserve_kwh: 1.0
+  base_consumption_kwh_per_km: 0.18
