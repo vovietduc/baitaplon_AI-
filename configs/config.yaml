@@ -1,0 +1,11 @@
+project:
+  name: AI Smart EV Route Planner
+  seed: 42
+  python_min_version: "3.11"
+vehicle:
+  capacity_kwh: 40.0
+  initial_energy_kwh: 20.0
+  reserve_kwh: 1.0
+experiments:
+  initial_energy_scenarios_kwh: [10.0, 20.0, 30.0]
+  objective: total_journey_time
