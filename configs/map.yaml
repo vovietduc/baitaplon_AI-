@@ -1,0 +1,7 @@
+map:
+  generator: deterministic_grid
+  seed: 42
+  rows: 5
+  columns: 5
+  charging_station_count: 5
+  bidirectional_roads: true
