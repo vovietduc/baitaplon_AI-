@@ -1,0 +1,5 @@
+experiments:
+  energy_levels_kwh: [10.0, 20.0, 30.0]
+  algorithms: [astar_baseline, dijkstra_energy, astar_energy, greedy_energy]
+  repetitions: 10
+  objective: total_journey_time
