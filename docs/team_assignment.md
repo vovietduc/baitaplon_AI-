@@ -2,7 +2,7 @@
 
 Repository: https://github.com/vovietduc/baitaplon_AI-
 
-> Điền họ tên, MSSV và GitHub username của từng thành viên trước khi bắt đầu sprint. Phân công dưới đây là theo vai trò, chưa gán danh tính vì nhóm chưa cung cấp danh sách thành viên.
+> Danh sách thành viên đã được cập nhật theo thông tin nhóm cung cấp. MSSV và GitHub username sẽ bổ sung sau khi nhóm xác nhận.
 
 | Vai trò | Module | Phạm vi công việc | Bàn giao |
 |---|---|---|---|
@@ -29,8 +29,8 @@ Repository: https://github.com/vovietduc/baitaplon_AI-
 ## Thành viên
 | STT | Họ tên | MSSV | GitHub username | Vai trò |
 |---:|---|---|---|---|
-| 1 | Chưa cập nhật | Chưa cập nhật | Chưa cập nhật | TV1 |
-| 2 | Chưa cập nhật | Chưa cập nhật | Chưa cập nhật | TV2 |
-| 3 | Chưa cập nhật | Chưa cập nhật | Chưa cập nhật | TV3 |
-| 4 | Chưa cập nhật | Chưa cập nhật | Chưa cập nhật | TV4 |
-| 5 | Chưa cập nhật | Chưa cập nhật | Chưa cập nhật | TV5 |
+| 1 | Lý Gia Bảo | Chưa cung cấp | Chưa cung cấp | TV1 – Trưởng nhóm/System |
+| 2 | Thành Khang | Chưa cung cấp | Chưa cung cấp | TV2 – Search |
+| 3 | Hùng Mạnh | Chưa cung cấp | Chưa cung cấp | TV3 – Agent & Logic |
+| 4 | Thành Đạt | Chưa cung cấp | Chưa cung cấp | TV4 – Machine Learning |
+| 5 | Việt Đức | Chưa cung cấp | Chưa cung cấp | TV5 – UI, QA & Docs |
